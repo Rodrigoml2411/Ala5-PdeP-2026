@@ -1,0 +1,17 @@
+Como ejecutar el programa
+
+Requisitos:
+- tener node.js y npm instalados.
+
+Pasos:
+1. abrir una terminal en la carpeta del proyecto.
+2. ejecutar npm install para instalar logicjs.
+3. ejecutar npm start para correr el programa.
+
+El programa muestra:
+- los aliados de batman.
+- los enemigos de superman.
+- el mentor de spider-man.
+- todos los pares de heroe y aliado.
+
+PD:Si ves esto, hola :D, que tengas un bello dia,tarde o noche.
